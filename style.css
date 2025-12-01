@@ -1,7 +1,7 @@
 
 /*CSS HOME*/
 h1, h2{
-    font-family: "Changa One", cursive; @import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Nerko+One&display=swap');
+    font-family: <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Nerko+One&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">;
       color: #294E2A;
 }
 
@@ -2076,7 +2076,7 @@ h2 {
     /* Container padre - CHIAVE PER IL CENTRAGGIO */
     .accanto2 {
         flex-direction: column !important;
-        align-items: center !important; /* Centra gli elementi */
+        align-items: center !important; 
         justify-content: center !important;
         gap: 20px;
         width: 100%;
@@ -2086,21 +2086,21 @@ h2 {
     .giallodex, .giallodex2 {
         background-color: #E1FF36;
         padding: 20px 20px;
-        border-radius: 30px; /* Bordo uniforme */
+        border-radius: 30px;
         display: flex;
         flex-direction: column;
         align-items: center;
         gap: 0px;
-        width: 80% !important; /* Larghezza controllata */
-        max-width: 600px; /* Limite massimo per schermi grandi */
-        margin: 0 auto !important; /* Centraggio orizzontale */
+        width: 80% !important; 
+        max-width: 600px;
+        margin: 0 auto !important; 
         text-align: center;
     }
 
     .giallosix2 {
         background-color: #E1FF36;
         padding: 40px 20px;
-        border-radius: 30px; /* Bordo uniforme */
+        border-radius: 30px; 
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -2113,7 +2113,7 @@ h2 {
     .giallosix2 p,
     .giallosix2 h3 {
         width: 100% !important;
-        text-align: center; /* Testo centrato per coerenza */
+        text-align: center;
     }
 
     /* Contenitori bianchi laterali */
